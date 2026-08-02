@@ -1,0 +1,369 @@
+body{
+    background-color: azure;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    background: linear-gradient(135deg, black, red);
+    padding-bottom: 10px;
+}
+
+header h1{
+    color:white;
+    font-size:40px;
+    letter-spacing:2px;
+}
+
+nav{
+    background-color: red;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    margin: 0px;
+    padding: 15px;
+    gap: 5px;
+}
+
+nav li {
+    background-color: black;
+    border-radius: 15px 0px 15px 0px;
+}
+
+nav a{
+    color: white;
+    display: block;
+    padding: 1rem;
+    text-decoration: none;
+}
+
+nav a:hover{
+    background-color: red;
+    color: black;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.container {
+    border: 5px solid black;
+    display: flex;
+    margin: 0.5rem;
+}
+
+section{
+    padding: 10px;
+}
+
+footer{
+    color: white;
+    margin-top: 1rem;
+    padding: 1rem;
+    text-align: center;
+}
+
+
+html{
+    scroll-behavior: smooth;
+}
+
+.tabla-propiedades{
+    max-width:900px;
+    margin:30px auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+th{
+    background:black;
+    color:white;
+    padding:15px;
+}
+
+td{
+    padding:12px;
+    border:1px solid gray;
+    text-align:center;
+}
+
+tbody tr:hover{
+    background-color:lightblue;
+    cursor:pointer;
+}
+
+nav a:active{
+    background-color: white;
+    color: red;
+}
+
+article:hover{
+    background-color: lightblue;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+aside:hover{
+    background-color: lightblue;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.container{
+    border: 5px solid black;
+    display: flex;
+    margin: 0.5rem;
+    container-type: inline-size;
+}
+
+
+body{
+    background-color: azure;
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header, footer {
+    background-color: black;
+}
+
+header h1{
+    color: red;
+    margin: 0px;
+    padding: 1rem;
+    text-align: center;
+}
+
+nav{
+    background-color: red;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    margin: 0px;
+    padding: 15px;
+    gap: 5px;
+}
+
+nav li{
+    background-color:black;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+nav a{
+    color:white;
+    padding:15px 25px;
+}
+
+nav li:hover{
+    transform:translateY(-5px);
+}
+
+nav a:hover{
+    background-color: red;
+    color: black;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.container {
+    border: 5px solid black;
+    display: flex;
+    margin: 0.5rem;
+}
+
+section{
+    padding: 10px;
+}
+
+footer{
+    color: white;
+    margin-top: 1rem;
+    padding: 1rem;
+    text-align: center;
+}
+
+
+html{
+    scroll-behavior: smooth;
+}
+
+.tabla-propiedades{
+    max-width:900px;
+    margin:30px auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+th{
+    background:black;
+    color:white;
+    padding:15px;
+}
+
+td{
+    padding:12px;
+    border:1px solid gray;
+    text-align:center;
+}
+
+tbody tr:hover{
+    background-color:lightblue;
+    cursor:pointer;
+}
+
+nav a:active{
+    background-color: white;
+    color: red;
+}
+
+article :hover{
+    background-color: lightblue;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+aside :hover{
+    background-color: lightblue;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.container{
+    border: 5px solid black;
+    display: flex;
+    margin: 0.5rem;
+    container-type: inline-size;
+}
+
+@container (max-width: 700px){
+
+    .container{
+        flex-direction: column;
+    }
+
+    section{
+        width: 100%;
+    }
+
+    aside{
+        width: 100%;
+        margin-top: 15px;
+        background-color: lightgray;
+        padding: 10px;
+    }
+
+}
+
+article{
+    background:white;
+    margin:15px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px gray;
+    transition:0.3s;
+}
+
+aside{
+    background:white;
+    padding:20px;
+    margin:10px;
+    border-radius:15px;
+    box-shadow:0 5px 10px gray;
+}
+
+h2, h3, h4{
+    color:#222;
+}
+
+h3{
+    border-left:8px solid red;
+    padding-left:10px;
+}
+
+tbody tr{
+    transition:0.3s;
+}
+
+tbody tr:hover{
+    background-color:#6dd5ed;
+    transform:scale(1.02);
+}
+
+.arriba{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:red;
+    color:white;
+    padding:15px;
+    border-radius:50%;
+    text-decoration:none;
+}
+
+.arriba:hover{
+    background:black;
+}
+
+
+
+@media (max-width: 768px){
+
+    /* Menú en columna */
+    nav ul{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav li{
+        width: 90%;
+        text-align: center;
+    }
+
+    /* Contenido principal en una sola columna */
+    .container{
+        flex-direction: column;
+    }
+
+    section,
+    aside{
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* Tabla adaptable */
+    .tabla-propiedades{
+        width: 95%;
+        overflow-x: auto;
+    }
+
+    table{
+        font-size: 14px;
+    }
+
+    th,
+    td{
+        padding: 8px;
+    }
+
+    header h1{
+        font-size: 28px;
+    }
+
+}
