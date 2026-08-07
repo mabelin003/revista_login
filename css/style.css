@@ -5,7 +5,7 @@ body{
 }
 
 header{
-    background: linear-gradient(135deg, black, red);
+    background: linear-gradient(135deg, black, rgb(63, 63, 241));
     padding-bottom: 10px;
 }
 
@@ -16,7 +16,11 @@ header h1{
 }
 
 nav{
-    background-color: red;
+    background-color: blue;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 0 20px;
 }
 
 nav ul{
@@ -28,7 +32,7 @@ nav ul{
 }
 
 nav li {
-    background-color: black;
+    background-color: rgb(163, 202, 214);
     border-radius: 15px 0px 15px 0px;
 }
 
@@ -40,7 +44,7 @@ nav a{
 }
 
 nav a:hover{
-    background-color: red;
+    background-color: rgb(87, 97, 247);
     color: black;
 }
 
@@ -50,7 +54,7 @@ main {
 }
 
 .container {
-    border: 5px solid black;
+    border: 5px solid rgb(0, 0, 0);
     display: flex;
     margin: 0.5rem;
 }
@@ -135,14 +139,14 @@ header, footer {
 }
 
 header h1{
-    color: red;
+    color: rgb(247, 244, 244);
     margin: 0px;
     padding: 1rem;
     text-align: center;
 }
 
 nav{
-    background-color: red;
+    background-color: rgb(57, 70, 247);
 }
 
 nav ul{
@@ -169,7 +173,7 @@ nav li:hover{
 }
 
 nav a:hover{
-    background-color: red;
+    background-color: blue;
     color: black;
 }
 
@@ -230,7 +234,7 @@ tbody tr:hover{
 
 nav a:active{
     background-color: white;
-    color: red;
+    color: blue;
 }
 
 article :hover{
@@ -293,7 +297,7 @@ h2, h3, h4{
 }
 
 h3{
-    border-left:8px solid red;
+    border-left:8px solid blue;
     padding-left:10px;
 }
 
@@ -310,7 +314,7 @@ tbody tr:hover{
     position:fixed;
     right:20px;
     bottom:20px;
-    background:red;
+    background:rgb(0, 4, 255);
     color:white;
     padding:15px;
     border-radius:50%;

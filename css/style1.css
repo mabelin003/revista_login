@@ -1,0 +1,118 @@
+/* Fondo de la página */
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0b1f4d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Formulario */
+form{
+    width: 400px;
+    background-color: #123b7a;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px white(248, 247, 247, 0.4);
+}
+
+
+/* Legend */
+legend{
+    color: white;
+    font-weight: bold;
+    padding: 0 10px;
+}
+p,a{
+    color: white;
+    padding: 0 10px;
+}
+
+/* Labels */
+label{
+    display: block;
+    color: white;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Inputs */
+input{
+    width: 100%;
+    padding: 10px;
+    background-color: #6fa8dc;
+    border: 2px solid #d9f2ff;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+/* Al seleccionar el campo */
+input:focus{
+    outline: none;
+    border-color: white;
+    background-color: #87ceeb;
+}
+
+/* Botón */
+button{
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    background-color: orange;
+    color: #054cf3;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Efecto del botón */
+button:hover{
+    background-color: darkorange;
+}
+
+.pagina-bienvenida {
+    background: linear-gradient(135deg, #001f3f, #164a7a);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pagina-bienvenida main {
+    text-align: center;
+    color: white;
+}
+
+.pagina-bienvenida h1 {
+    font-size: 80px;
+    letter-spacing: 5px;
+    margin: 0;
+    text-shadow: 3px 3px 10px black;
+}
+
+.pagina-bienvenida p {
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+.btn-inicio{
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background-color: #1e90ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-inicio:hover{
+    background-color: #0b6fd6;
+}
